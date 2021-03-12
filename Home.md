@@ -8,7 +8,7 @@ Commands:
 - addme
 - roleme
 - compare
-- test :^)
+- test
 
 Commands limited to server owner:
 - toggleupdates

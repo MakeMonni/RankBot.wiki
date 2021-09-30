@@ -1,5 +1,7 @@
 Welcome to the BeatSaberRankBot wiki!
 
+# **This page is outdated**
+
 This bot uses the [Scoresaber](https://new.scoresaber.com/) API.
 
 Commands:

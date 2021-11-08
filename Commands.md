@@ -1,4 +1,5 @@
 All commands here assume the prefix is `?`
+If something here is not correct or in general need help, feel free to message `Make#6000`.
 
 ## Addme
 

@@ -309,6 +309,18 @@ If something here is not correct or in general need help, feel free to message `
 #### Example
  - `?roll 200` or `?roll`
 
+## Scorecheck
+
+#### What it does
+ - Shows score and possible beatsavior data of selected leaderboard.
+
+#### What it needs
+- A leaderboard id and a target user (if no target user, defaults to yourself)
+- The targeted user needs to have set a song on that leaderboard
+
+#### Example
+- `?scorecheck 295833` or `?scorecheck 181568 76561198362923485`
+
 ## Snipelist
 
 #### What it does

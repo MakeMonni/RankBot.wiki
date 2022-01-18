@@ -193,13 +193,13 @@ If something here is not correct or in general need help, feel free to message `
  - Gives you a list of maps you have a score of over or under a specified amount.
 
 #### What it needs
- - An operator of `<` for scores over or `>` for scores under amount.
+ - An operator of `over` for scores over or `under` for scores under amount.
  - An amount of accuracy.
  - You need to have used the `?gains` command first.
 
 #### Example
- - `?improve > 95` will give scores under 95%
- - while `?improve < 95` will give scores over 95%
+ - `?improve under 95` will give scores under 95%
+ - while `?improve over 95` will give scores over 95%
 
 ## Leaderboard
 

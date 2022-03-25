@@ -330,9 +330,10 @@ If something here is not correct or in general need help, feel free to message `
  - The user needs to have used the `?gains` and `?addme` commands.
  - A target in form of a ping `@user` or a scoresaber id.
  - Argument as ranked, unranked or none
+ - Final argument can be given as `unplayed` which will give you maps you havnt played but the other player has
 
 #### Example
- - `?snipelist user ranked` or `?snipelist 1235123142451` 
+ - `?snipelist user ranked` or `?snipelist 1235123142451` or `?snipelist 123123123123 ranked `
 
 ## Test
 

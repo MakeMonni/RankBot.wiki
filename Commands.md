@@ -266,13 +266,15 @@ If something here is not correct or in general need help, feel free to message `
 ## Playlistupdate
 
 #### What it does
- - Tries to update all the maps on the playlist to the newest version of that map.
+ - Tries to update all the maps on the playlist to the newest version of that map, can also remove deleted maps from the playlist.
 
 #### What it needs
  - The user needs to provide a playlist in the same command as an attachment.
+ - Can provide `clean` as argument to remove deleted maps instead of just warning of them.
 
 #### Example
  - `?playlistupdate` + attachment
+ - `?playlistupdate clean` + attachment
 
 ## Randombsr
 

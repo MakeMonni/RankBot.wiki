@@ -35,6 +35,18 @@ If something here is not correct or in general need help, feel free to message `
 #### Example
  - `?compare @user` or `?compare 12345678912345697`
 
+## Countryrank
+
+#### What it does
+ - Gives you a playlist of a specific players #x scores in the country.
+
+#### What it needs
+ - A user ID 
+ - A rank
+
+#### Example
+ - `?countryrank 12345678912345697 2`
+
 ## Creatematch
 
 #### What it does
@@ -286,6 +298,18 @@ If something here is not correct or in general need help, feel free to message `
 
 #### Example
  - `?randombsr`
+
+## Recentlist
+
+#### What it does
+ - Gives you a playlist of a players x amount of recently played maps.
+
+#### What it needs
+ - A player id.
+ - An amount.
+
+#### Example
+ - `?recentlist 1235123142451 20`
 
 ## Roleme
 

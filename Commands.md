@@ -12,7 +12,7 @@ If something here is not correct or in general need help, feel free to message `
 #### Example
  - `?addme 12345678912345697` or `?addme https://scoresaber.com/u/12345678912345697`
 
-## Beatsavior
+## Beatsavior **THIS COMMAND IS DEPRECATED**
 
 #### What it does
  - Verifies you as a beatsavior user ( currently bugged and is not needed ).
@@ -23,7 +23,7 @@ If something here is not correct or in general need help, feel free to message `
 #### Example
  - `?beatsavior`
 
-## Compare
+## Compare  **THIS COMMAND IS DEPRECATED**
 
 #### What it does
  - Gives you a comparison of your and another players general stats such as pp, average acc and rank.
@@ -160,11 +160,10 @@ If something here is not correct or in general need help, feel free to message `
  - Gets all the ranked maps from the scoresaber API, displays all new ranked maps in a neat format and updates local db pp values for new maps.
 #### What it needs
  - **Command user needs to be the server owner**.
- - A value of how many maps to request
  - If no embed for each new map is wanted you can use the `nopost` argument after the value. Recommended for first time running the command.
 
 #### Example
- - `?getranked 5000` or `?getranked 5000 nopost`
+ - `?getranked` or `?getranked nopost`
 
 ## Guest
 

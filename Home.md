@@ -1,4 +1,4 @@
 Welcome to the BeatSaberRankBot wiki!
 
-Refer to the commands tab for commands
+Refer to the commands page for commands
 

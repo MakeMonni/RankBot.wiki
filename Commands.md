@@ -251,7 +251,7 @@ If something here is not correct or in general need help, feel free to message `
 
 #### What it does
  - Creates a playlist of choice
-  - `Random` with an amount
+  - `Random` with an amount and optional filters in any order (NJS, NPS or song length) *see examples below*.
   - `Beatsage` all beatsage maps in the local database.
   - `Mapper` all maps by specific user in the local database.
   - `Ranked` all ranked maps.
@@ -260,7 +260,7 @@ If something here is not correct or in general need help, feel free to message `
  - An argument what sort of playlist the user wants, *see above*. 
 
 #### Example
- - `?playlist ranked` or `?playlist mapper nailgunjesus`
+ - `?playlist ranked`, `?playlist mapper nailgunjesus` or `?playlist random njs:under:14 nps:over:11 length:under:60(in seconds)`
 
 ## Playlistinfo
 

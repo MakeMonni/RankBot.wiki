@@ -261,7 +261,11 @@ If something here is not correct or in general need help, feel free to message `
  - An argument what sort of playlist the user wants, *see above*. 
 
 #### Examples
- - `?playlist ranked`, `?playlist ranked under 9`, `?playlist mapper nailgunjesus joshabi`, `?playlist random 50 njs:under:14 nps:over:11 length:under:60(in seconds)`, `?playlist rating 25 over 90(in %, true rating)`
+ - `?playlist ranked`
+ - `?playlist ranked under 9` 
+ - `?playlist mapper nailgunjesus joshabi`
+ - `?playlist random 50 njs:under:14 nps:over:11 length:under:60(in seconds)` 
+ - `?playlist rating 25 over 90(in %, true rating)`
 
 ## Playlistinfo
 

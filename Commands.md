@@ -254,7 +254,7 @@ If something here is not correct or in general need help, feel free to message `
   - `Random` with an amount and optional filters in any order (NJS, NPS or song length).
   - `Rating` with an amount, over or under and rating (in %, true rating).
   - `Beatsage` all beatsage maps in the local database.
-  - `Mapper` all maps by specific user in the local database.
+  - `Mapper` all maps by specific mapper(s) in the local database.
   - `Ranked` all ranked maps. Optionally with star ratings over or under a value.
 
 #### What it needs
